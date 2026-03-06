@@ -1,0 +1,64 @@
+{
+  "hero": {
+    "fullName": "Tala Idrees",
+    "profilePicture": "/avatar.jpeg",
+    "welcomeMessage": "Hi, I'm Tala. I'm passionate about building smart, professional, and reliable software solutions."
+  },
+  "about": {
+    "bio": "I'm a recent graduate with a strong passion for Software Engineering and Artificial Intelligence. I love learning and experimenting with new technologies to build professional applications and websites. My goal is to create software that is reliable, maintainable, and user-friendly, applying best practices in CI/CD, Cloud (AWS, Docker), and DevOps. I'm eager to grow as a full-stack developer capable of designing integrated systems from scratch and solving real-world problems."
+  },
+  "skills": [
+    { "name": "Problem Solving", "proficiency": "Advanced", "icon": "Zap" },
+    { "name": "Data Analysis", "proficiency": "Intermediate", "icon": "BarChart" },
+    { "name": "Databases", "proficiency": "Intermediate", "icon": "Database" },
+    { "name": "Python", "proficiency": "Intermediate", "icon": "Terminal" },
+    { "name": "PHP", "proficiency": "Intermediate", "icon": "Server" },
+    { "name": "HTML & CSS", "proficiency": "Intermediate", "icon": "Code2" }
+  ],
+  "projects": [
+    {
+      "image": "/projects/tawjihi-website.png.jpeg",
+      "name": "Tawjihi Student Platform",
+      "description": "A web platform developed for Tawjihi students to access study resources and educational materials. Built using PHP, HTML, CSS, and basic JavaScript.",
+      "githubLink": "https://github.com/talaidrys/tawjihi-platform"
+    }
+  ],
+  "experience": [
+    {
+      "institutionLogo": null,
+      "name": "Internship / Training Projects",
+      "role": "Software Developer (Student Projects)",
+      "gpa": null,
+      "startDate": "2025",
+      "endDate": "Present",
+      "type": "work"
+    }
+  ],
+  "education": [
+    {
+      "institutionLogo": null,
+      "name": "Hassan Bin Thabet School - Technology Branch",
+      "role": "High School Diploma",
+      "gpa": null,
+      "startDate": "2015",
+      "endDate": "2021",
+      "type": "education"
+    },
+    {
+      "institutionLogo": "/logos/university.svg",
+      "name": "Palestine Polytechnic University",
+      "role": "B.S. in Computer Science",
+      "gpa": "3.5",
+      "startDate": "2021",
+      "endDate": "2025",
+      "type": "education"
+    }
+  ],
+  "contact": {
+    "email": "talaidrees685@gmail.com",
+    "phone": "0598671657",
+    "linkedin": "https://www.linkedin.com/in/tala-idrees-9240ba3aa",
+    "github": "https://github.com/talaidrys"
+  
+  }
+}
