@@ -1,11 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// For GitHub Pages: use base '/my-portfolio/' if repo is username.github.io/my-portfolio
-// Use base: '/' if using a custom domain or username.github.io
-const base = process.env.NODE_ENV === 'production' ? '/my-portfolio/' : '/'
-
+// Relative base so the app works on any GitHub Pages URL
+// (e.g. username.github.io/repo-name/ or username.github.io/)
 export default defineConfig({
   plugins: [react()],
-  base,
+  base: './',
 })
