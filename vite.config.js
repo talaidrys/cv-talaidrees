@@ -1,9 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Relative base so the app works on any GitHub Pages URL
-// (e.g. username.github.io/repo-name/ or username.github.io/)
+// Base URL for assets. GitHub Actions sets VITE_BASE_URL to /repo-name/
+// For local deploy (npm run deploy): use your repo name, e.g. '/my-portfolio/'
+const base = process.env.VITE_BASE_URL || '/my-portfolio/'
+
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  base,
 })
