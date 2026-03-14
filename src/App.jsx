@@ -7,6 +7,7 @@ import { Skills } from './components/Skills'
 import { Projects } from './components/Projects'
 import { Experience } from './components/Experience'
 import { Contact } from './components/Contact'
+import { Tools } from './components/Tools'
 
 function PortfolioContent() {
   const { data, loading, error } = usePortfolioData()
@@ -38,6 +39,7 @@ function PortfolioContent() {
         <Skills skills={data.skills} />
         <Projects projects={data.projects} />
         <Experience experience={data.experience} education={data.education} />
+        {data.tools?.length > 0 && <Tools tools={data.tools} />}
         <Contact contact={data.contact} />
       </main>
     </>

@@ -8,6 +8,8 @@ import {
   Terminal,
   Zap,
   BarChart,
+  Settings,
+  PenTool,
   Box,
 } from 'lucide-react'
 
@@ -21,6 +23,8 @@ const iconMap = {
   Terminal,
   Zap,
   BarChart,
+  Settings,
+  PenTool,
 }
 
 export function SkillIcon({ name }) {

@@ -38,6 +38,11 @@ function TimelineItem({ item, index, isLast }) {
           </h3>
         </div>
         <p className="text-slate-600 dark:text-slate-400 mt-0.5">{item.role}</p>
+        {item.description && (
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
+            {item.description}
+          </p>
+        )}
         {item.gpa && (
           <p className="text-sm text-slate-500 dark:text-slate-500 mt-1">
             GPA: {item.gpa}

@@ -64,11 +64,18 @@ export function Projects({ projects }) {
                         {project.name.charAt(0)}
                       </div>
                     </div>
-                    <div className="p-4 flex items-center justify-between">
-                      <span className="font-semibold text-slate-900 dark:text-white truncate">
-                        {project.name}
-                      </span>
-                      <Github className="w-5 h-5 text-slate-500 group-hover:text-slate-900 dark:group-hover:text-white flex-shrink-0" />
+                    <div className="p-4">
+                      <div className="flex items-center justify-between gap-2 mb-1">
+                        <span className="font-semibold text-slate-900 dark:text-white truncate">
+                          {project.name}
+                        </span>
+                        <Github className="w-5 h-5 flex-shrink-0 text-slate-500 group-hover:text-slate-900 dark:group-hover:text-white" />
+                      </div>
+                      {project.description && (
+                        <p className="text-sm text-slate-600 dark:text-slate-400 line-clamp-2">
+                          {project.description}
+                        </p>
+                      )}
                     </div>
                   </motion.div>
                 </a>

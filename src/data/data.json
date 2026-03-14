@@ -2,48 +2,54 @@
   "hero": {
     "fullName": "Tala Idrees",
     "profilePicture": "/avatar.jpeg",
-    "welcomeMessage": "Hi, I'm Tala. I'm passionate about building smart, professional, and reliable software solutions."
+    "welcomeMessage": "Hi, I'm Tala. I'm a Computer Science graduate passionate about building scalable web applications and leveraging AI to optimize software development."
   },
   "about": {
-    "bio": "I'm a recent graduate with a strong passion for Software Engineering and Artificial Intelligence. I love learning and experimenting with new technologies to build professional applications and websites. My goal is to create software that is reliable, maintainable, and user-friendly, applying best practices in CI/CD, Cloud (AWS, Docker), and DevOps. I'm eager to grow as a full-stack developer capable of designing integrated systems from scratch and solving real-world problems."
+    "bio": "A recent Computer Science graduate from Palestine Polytechnic University with a solid foundation in Full-Stack development. Experienced in building integrated systems from scratch using PHP and modern frameworks like React. Skilled in utilizing AI-powered tools (Cursor) to accelerate development and improve code quality. Eager to apply my technical background in software engineering, DevOps, and IT support to solve complex real-world problems."
   },
   "skills": [
     { "name": "Problem Solving", "proficiency": "Advanced", "icon": "Zap" },
-    { "name": "Data Analysis", "proficiency": "Intermediate", "icon": "BarChart" },
-    { "name": "Databases", "proficiency": "Intermediate", "icon": "Database" },
-    { "name": "Python", "proficiency": "Intermediate", "icon": "Terminal" },
-    { "name": "PHP", "proficiency": "Intermediate", "icon": "Server" },
-    { "name": "HTML & CSS", "proficiency": "Intermediate", "icon": "Code2" }
+    { "name": "Full-Stack Development (PHP & React)", "proficiency": "Advanced", "icon": "Code2" },
+    { "name": "Database Management (SQL & MySQL)", "proficiency": "Advanced", "icon": "Database" },
+    { "name": "Languages (C++, Python, C#, Java)", "proficiency": "Intermediate", "icon": "Terminal" },
+    { "name": "DevOps & Tools (Docker, n8n, Postman)", "proficiency": "Intermediate", "icon": "Settings" },
+    { "name": "UI/UX Design (Figma)", "proficiency": "Intermediate", "icon": "PenTool" }
   ],
   "projects": [
     {
+      "image": "/projects/portfolio.png",
+      "name": "Personal AI-Powered Portfolio",
+      "description": "A dynamic portfolio built with React.js and styled with modern CSS. Developed using Cursor AI for code optimization and hosted on GitHub.",
+      "githubLink": "https://github.com/talaidrys/portfolio"
+    },
+    {
       "image": "/projects/tawjihi-website.png.jpeg",
-      "name": "Tawjihi Student Platform",
-      "description": "A web platform developed for Tawjihi students to access study resources and educational materials. Built using PHP, HTML, CSS, and basic JavaScript.",
+      "name": "Tawjihi Plus Platform",
+      "description": "A full-stack web platform for Tawjihi students. Developed the entire UI, backend logic, and database for managing educational resources using PHP and MySQL.",
       "githubLink": "https://github.com/talaidrys/tawjihi-platform"
     }
   ],
   "experience": [
     {
+      "institutionLogo": "/logos/municipality.svg",
+      "name": "Hebron Municipality",
+      "role": "Field Trainee (IT Department)",
+      "startDate": "2024",
+      "endDate": "2025",
+      "type": "work",
+      "description": "Gained practical experience in municipal IT operations and technical task management."
+    },
+    {
       "institutionLogo": null,
-      "name": "Internship / Training Projects",
-      "role": "Software Developer (Student Projects)",
-      "gpa": null,
-      "startDate": "2025",
+      "name": "Freelance IT Technician",
+      "role": "Computer Technician & Support",
+      "startDate": "2021",
       "endDate": "Present",
-      "type": "work"
+      "type": "work",
+      "description": "Specialized in hardware repair, software installation, system formatting, and technical troubleshooting."
     }
   ],
   "education": [
-    {
-      "institutionLogo": null,
-      "name": "Hassan Bin Thabet School - Technology Branch",
-      "role": "High School Diploma",
-      "gpa": null,
-      "startDate": "2015",
-      "endDate": "2021",
-      "type": "education"
-    },
     {
       "institutionLogo": "/logos/university.svg",
       "name": "Palestine Polytechnic University",
@@ -60,5 +66,6 @@
     "linkedin": "https://www.linkedin.com/in/tala-idrees-9240ba3aa",
     "github": "https://github.com/talaidrys",
     "cvPdfPath": "/my-cv.pdf"
-  }
+  },
+  "tools": ["Docker", "Figma", "Postman", "n8n", "VS Code", "Cursor", "Anti-Gravity"]
 }
