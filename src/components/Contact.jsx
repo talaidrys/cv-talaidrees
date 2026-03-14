@@ -71,13 +71,12 @@ export function Contact({ contact }) {
             {contact.cvPdfPath && (
               <motion.a
                 href={cvUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 mt-6 px-5 py-3 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-medium hover:opacity-90 transition-opacity"
+                download="my-cv.pdf"
+                className="inline-flex items-center gap-2 mt-6 px-5 py-3 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-medium hover:opacity-90 transition-opacity shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-slate-400 dark:focus:ring-slate-500 focus:ring-offset-2"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <FileDown className="w-5 h-5" />
+                <FileDown className="w-5 h-5" aria-hidden />
                 Download CV
               </motion.a>
             )}
